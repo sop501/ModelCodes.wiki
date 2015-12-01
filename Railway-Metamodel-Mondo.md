@@ -6,7 +6,7 @@ model elements are
 Route, sensors, semaphores,track elements, segments, switches, position
 
 constraints
-1) ConnectedSegments: Each segment should have at most 5 sensors connected to it
+1) ConnectedSegments: Each sensor should have at most 5 segments++ connected to it
 2) PosLength: the length of a segment should be positive
 3) RouteSensor: All sensors associated to a switch that belongs to a route must also be directly associated to the same route
 4) SemaphoreNeighbour: routes connected through sensor and track elements have to belong to the same semaphores
